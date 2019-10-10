@@ -1,0 +1,1 @@
+平均ホール長を意味する `Hole Length Average` の略
