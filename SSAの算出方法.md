@@ -12,3 +12,6 @@ PR = a * RS + b
 1. 完成した方程式は、`PR = A * RS + B`となる。
 1. 結局、当該大会の`SSA`はプレイヤーレイティング`1000`の選手が1ラウンド、プレーした時のラウンドスコアなので、`SSA = (1000 - B) / A`にて求めることができる。
 
+<p align="center">
+  <img src="img/Round_Score_v_Player_Rating.png">
+</p>
